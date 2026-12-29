@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120">
+<title>Original domino mosaic study</title><rect width="180" height="120" rx="4" fill="#49382d"/>
+<g transform="translate(18 6)" stroke="#49382d" stroke-width="2">
+<rect width="72" height="36" rx="3" fill="#c48d49"/><rect x="72" width="36" height="72" rx="3" fill="#789483"/>
+<rect x="108" width="36" height="72" rx="3" fill="#cf795f"/><rect y="36" width="72" height="36" rx="3" fill="#cf795f"/>
+<rect y="72" width="72" height="36" rx="3" fill="#789483"/><rect x="72" y="72" width="72" height="36" rx="3" fill="#c48d49"/>
+</g></svg>
