@@ -1,0 +1,3 @@
+# Verification
+
+Node24 npm test independent17-placement subset oracle exhausts131072 subsets and compares16384 state counts. Witness checks true adjacency, valid orientation, nonoverlap and exact free mask; distinguishes null and empty witness. Bounds, geometry, presets and history. Hosted browser actual static site verifies actual SVG horizontal and vertical shapes, blocker marks, table, native keyboard/touch/select, all presets and draft/apply/undo/reset, four widths×two motion modes, strict overflow/local table, custom404/no errors. CodeQL full JS/TS and Actions extraction. Hosted evidence pending.
