@@ -1,0 +1,16 @@
+name: Mosaic or layout discrepancy
+description: Report reproducible symbolic board behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: board
+    attributes:
+      label: Symbolic blocked cells, orientation and draft or applied state
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Expected and observed cover count, witness, browser and viewport
+    validations:
+      required: true
