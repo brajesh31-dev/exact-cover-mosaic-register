@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exact Cover Mosaic Register — tiny domino covering puzzle</title>
+<meta name="description" content="Explore exact domino tiling counts on a symbolic three-by-four board with blocked cells.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/exact-cover-mosaic-register/"><link rel="stylesheet" href="./style.css">
+<link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to mosaic bench</a>
+<header><span>EXACT COVER / MOSAIC REGISTER</span><span>PUZZLE STUDIES · PLATE 08</span></header>
+<main><section class="intro"><div><p class="label">TWELVE CELLS / EXACT TWO-CELL TILES</p>
+<h1>Leave the holes.<br>Cover the rest.</h1><p>Block any cells in a tiny three-row, four-column mosaic.
+Choose allowed domino orientations, count every complete cover and see one actual witness.
+This is abstract recreational geometry, not physical cutting or allocation.</p></div>
+<img src="./art/register.svg" alt="Original geometric domino mosaic illustration" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED / EXACT MOSAIC COVER</p>
+<div class="plots"><figure><figcaption>Applied board and witness</figcaption>
+<svg id="graph" viewBox="0 0 208 164" role="img" aria-label="Applied mosaic board"></svg></figure>
+<figure><figcaption>Draft board and witness</figcaption>
+<svg id="draft-graph" viewBox="0 0 208 164" role="img" aria-label="Draft mosaic board"></svg></figure></div>
+<p id="applied-receipt" class="receipt"></p><p id="draft-receipt" class="receipt draft"></p>
+<p class="label">APPLIED / WITNESS DOMINOES</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable cover witness">
+<table><caption>Selected cell pairs in the first complete cover</caption>
+<thead><tr><th scope="col">Domino</th><th scope="col">Cell pair</th><th scope="col">Orientation</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<p>Dark marked cells are blocked; colored rectangles are actual domino placements.
+A board with no cover shows uncovered cells, never a pretend partial solution.
+The all-blocked board has one empty cover.</p></section>
+<aside><p class="label">CELL CONTROL / DRAFT</p><p>Check a cell to block it. Uncheck to make it available.</p>
+<div id="cells" class="cell-controls" role="group" aria-label="Draft blocked cells"></div>
+<label for="mode">Allowed domino orientations</label><select id="mode">
+<option value="3">Horizontal and vertical</option><option value="1">Horizontal only</option>
+<option value="2">Vertical only</option><option value="0">None</option></select>
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>Study boards</h2><div id="presets" class="presets"></div>
+<p>Native checkboxes support Space and touch. Each allowed domino covers exactly two adjacent free cells.
+Apply a changed draft, Undo or Reset. The count includes distinct fixed-grid placements.</p></aside></div>
+<section class="notes"><h2>Read the cover</h2><p>Reference: <a href="https://math.mit.edu/~rstan/papers/comb.pdf">MIT mathematics combinatorics notes on tilings</a>.
+The search branches on the first uncovered cell and each legal neighboring domino.
+Only completed covers count, and the witness is the first completed cover in traversal order.</p></section></main>
+<footer>Independent puzzle education · symbolic 3×4 grid · no stored data</footer>
+<script type="module" src="./app.mjs"></script></body></html>
